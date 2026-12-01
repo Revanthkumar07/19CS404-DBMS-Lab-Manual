@@ -1,6 +1,6 @@
 # Experiment 7: PL/SQL – Variables, Control Structures and Loops
 ## NAME : BEEDA VENKATA REVANTH KUMAR
-## REG NO: 212224040055
+## REG NO: 212224240023
 ## AIM
 To write and execute simple PL/SQL programs using variables, loops, and conditional statements.
 
